@@ -1,0 +1,43 @@
+# ARQUIVO SINTETICO PARA APRENDER A USAR O DONFLOW. NAO SAIU DO SIESTA.
+%block ChemicalSpeciesLabel
+ 1  5  B
+ 2  7  N
+%endblock ChemicalSpeciesLabel
+%block AtomicCoordinatesAndAtomicSpecies
+ 0.000000 0.000000 0.000000 1
+ 0.000000 1.445685 0.000000 2
+ 0.000000 0.000000 3.330000 2
+ 0.000000 1.445685 3.330000 1
+%endblock AtomicCoordinatesAndAtomicSpecies
+%block ExternalElectricField
+ 0.000000 0.000000 0.000000 V/Ang
+%endblock ExternalElectricField
+
+mulliken: Atomic and Orbital Populations:
+
+Species: B
+Atom  Qatom
+   1    2.690
+   4    2.710
+
+Species: N
+Atom  Qatom
+   2    5.290
+   3    5.310
+
+mulliken: Qtot =       16.000
+
+Hirshfeld Net Atomic Populations:
+Atom #    Qatom  Species
+     1    0.205  B
+     2   -0.195  N
+     3   -0.205  N
+     4    0.195  B
+
+Voronoi Net Atomic Populations:
+Atom #    Qatom  Species
+     1    0.184  B
+     2   -0.176  N
+     3   -0.184  N
+     4    0.176  B
+

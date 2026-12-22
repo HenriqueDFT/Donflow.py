@@ -1,0 +1,6 @@
+# Entrada de exemplo, incompleta de proposito
+SystemName   hBN_bicamada
+SystemLabel  hBN_bicamada
+%block ExternalElectricField
+  0.000000 0.000000 0.200000 V/Ang
+%endblock ExternalElectricField
