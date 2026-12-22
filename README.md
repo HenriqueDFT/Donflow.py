@@ -62,7 +62,7 @@ Para executar cálculos, o comando `siesta` precisa estar no `PATH`. As ferramen
 ## Primeiros passos
 
 ```bash
-python Donflow.py
+python3 Donflow.py
 ```
 
 Clique na ferramenta desejada. Cada uma abre em janela própria e também pode ser iniciada sozinha, por exemplo com `python scripts/view.py`.
