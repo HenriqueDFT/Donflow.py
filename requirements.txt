@@ -1,0 +1,11 @@
+numpy
+pandas
+matplotlib
+seaborn
+Pillow
+PyQt5
+psutil
+reportlab
+openpyxl
+fpdf2
+sv-ttk

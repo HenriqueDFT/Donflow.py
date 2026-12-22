@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Se usar o Donflow, cite-o como abaixo."
+type: software
+title: Donflow
+authors:
+  - family-names: Liberato
+    given-names: Henrique Lago
+    affiliation: Universidade Federal do Piauí
+  - family-names: Ferreira
+    given-names: Ramon Sampaio
+    affiliation: Universidade Federal do Piauí
+date-released: "2025-11-14"
+identifiers:
+  - type: other
+    value: BR512025006093-9
+    description: Registro de programa de computador no INPI
+repository-code: "https://github.com/HenriqueDFT/donflow"
